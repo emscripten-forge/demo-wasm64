@@ -19,6 +19,7 @@ It ships a multi-language notebook stack that runs entirely in the browser on wa
 
 | Kernel | Notebook |
 | --- | --- |
+| Xeus-C++ | [`cpp.ipynb`](https://emscripten-forge.github.io/demo-wasm64/notebooks/?path=cpp.ipynb) |
 | Xeus-LFortran | [`lfortran.ipynb`](https://emscripten-forge.github.io/demo-wasm64/notebooks/?path=lfortran.ipynb) |
 | Xeus-Lua | [`lua.ipynb`](https://emscripten-forge.github.io/demo-wasm64/notebooks/?path=lua.ipynb) |
 | Xeus-Nelson | [`nelson.ipynb`](https://emscripten-forge.github.io/demo-wasm64/notebooks/?path=nelson.ipynb) |
